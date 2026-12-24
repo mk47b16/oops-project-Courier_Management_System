@@ -1,0 +1,62 @@
+UML CLASS DIAGRAM (text version)
+
+                 <<abstract>>
+                    Person
+        -----------------------------
+        - id : int
+        - name : String
+        - phone : String
+        -----------------------------
+        + Person()
+        + Person(id,name,phone)
+        + get/set methods
+        + displayRole() : void {abstract}
+                  / \
+                 /   \
+                /     \
+          Customer   DeliveryAgent
+          ---------   --------------
+          - address   - area
+                       - available
+
+Customer *---- Address
+Parcel   *---- Address
+Parcel   *---- Tracking
+Parcel   *---- Payment
+
+              <<interface>>
+                 Chargeable
+              --------------
+              + calculateCharge()
+                    ^
+                    |
+                  Parcel
+              ----------------
+              - parcelId
+              - senderName
+              - receiverName
+              - weight
+              - deliveryType
+              - charge
+              - agentId
+              ----------------
+              + calculateCharge()
+              + calculateCharge(extraCharge)
+              + calculateCharge(rate, express)
+
+Courier
+-----------------------------
+- customers : ArrayList<Customer>
+- agents : ArrayList<DeliveryAgent>
+- parcels : ArrayList<Parcel>
+-----------------------------
++ addCustomer()
++ addAgent()
++ addParcel()
++ findCustomer()
++ findAgent()
++ findParcel()
++ assignAgent()
++ updateStatus()
+
+Courier manages Customer, DeliveryAgent and Parcel collections.

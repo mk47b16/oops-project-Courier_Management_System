@@ -1,0 +1,19 @@
+
+============================================
+        COURIER MANAGEMENT SYSTEM
+============================================
+1.  Add Customer
+2.  Add Delivery Agent
+3.  Book Parcel
+4.  Calculate Parcel Charge
+5.  Assign Delivery Agent
+6.  Update Parcel Status
+7.  Track Parcel
+8.  Display All Customers
+9.  Display All Delivery Agents
+10. Display All Parcels
+11. Save Data
+12. Exit
+============================================
+Enter your choice: Data saved successfully to courier_data.txt
+Thank you for using the Courier Management System!

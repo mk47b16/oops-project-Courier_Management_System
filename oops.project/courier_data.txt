@@ -1,0 +1,3 @@
+CUSTOMER|1234|marmik|93201323|h502|345|jaipur|3030007
+AGENT|1|Amit Sharma|9876543210|Delhi|true
+AGENT|2|Riya Patel|9876501234|Noida|true
